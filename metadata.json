@@ -1,0 +1,6 @@
+{
+  "name": "PathPilot - One-Stop Career & Education Advisor",
+  "description": "Personalized career guidance, skill gap analysis, and tailored learning roadmaps for college students and early-career learners.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
